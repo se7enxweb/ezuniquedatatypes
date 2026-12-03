@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>eZ Publish unique datatypes extension</name>
-        <version>0.5 beta</version>
+        <version>1.0.1</version>
+        <status>approved</status>
         <copyright>Copyright (C) Piotrek Karas, Copyright (C) SELF s.c.</copyright>
         <license>GNU General Public License</license>
         <info_url>http://eab.uk</info_url>

@@ -46,3 +46,5 @@ Requires eZ Publish 4 or eZ Publish 5 Legacy Edition.
 ## Usage
 
 Edit classes and add attributes using the relevant datatype.
+
+**Official status:** Officially Approved for Exponential 6.
