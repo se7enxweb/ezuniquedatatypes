@@ -30,7 +30,7 @@ class ezuniquedatatypesInfo {
     function info()
     {
         return array( 'Name' => 'eZ Unique Datatypes',
-                      'Version' => '1.0.1',
+                      'Version' => '1.0.2',
                       'Official status' => 'Approved',
                       'Copyright' => 'Copyright (C) 2007-'.date("Y").' <a href="http://www.mediaself.pl/" target="_blank">mediaSELF.pl</a>',
                       'Author' => 'Piotr Karaś',

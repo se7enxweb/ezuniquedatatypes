@@ -1,6 +1,6 @@
 {
-    "name": "eab/ezuniquedatatypes",
-    "description": "eZ Publish unique datatypes extension",
+    "name": "se7enxweb/ezuniquedatatypes",
+    "description": "Adds Exponential datatypes whose values must be unique across content objects.",
     "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
